@@ -1,0 +1,9 @@
+
+{
+  "name": "Unnati Odisha - Empowering Communities",
+  "description": "A high-performance NGO platform dedicated to social impact, education, and sustainable development in Odisha. Features interactive initiatives, impact tracking, and an AI-powered community assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
